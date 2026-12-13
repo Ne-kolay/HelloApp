@@ -1,0 +1,6 @@
+.git
+.idea
+target
+monitoring
+.env
+*.md
