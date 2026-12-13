@@ -19,6 +19,6 @@ class HelloEndpointTest {
     @Test
     void helloReturns200() throws Exception {
         mockMvc.perform(get("/hello"))
-                .andExpect(status().isNotFound());
+                .andExpect(status().isOk());
     }
 }
